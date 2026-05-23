@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/FirasBrr/CNI-intern-front
+[submodule "backend"]
+	path = backend
+	url = https://github.com/FirasBrr/CNI-intern-backend
